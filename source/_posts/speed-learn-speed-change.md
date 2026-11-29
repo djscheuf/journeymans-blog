@@ -11,6 +11,25 @@ date: 2025-02-18 09:30:00
 photos: 
   - img/post_img/chalk_steps.jpg
 description: Feedback is critical to learning. Slow Feedback slows change. So how do can we change faster!?
+further_reading:
+  - title: "Make It Stick"
+    url: "https://www.amazon.com/dp/0674729013/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0674729013"
+    affiliate: true
+    cover: "make-it-stick.jpg"
+  - title: "Wiring the Winning Organization"
+    url: "https://www.amazon.com/dp/1950508420/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1950508420"
+    affiliate: true
+    cover: "wiring-the-winning-organization.jpg"
+  - title: "Sooner Safer Happier"
+    url: "https://www.amazon.com/dp/1950508412/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1950508412"
+    affiliate: true
+    cover: "sooner-safer-happier.jpg"
 ---
 
 290 Words | ~1.5min read
@@ -35,6 +54,6 @@ The best way to change fast, is to change slow.
 Work on improving your feedback clarity, and frequency. Good Clarity, and greater frequency will enable more rapid learning and development.
 
 Dive Deeper:
-On Learning and Feedback: [Make It Stick](https://www.amazon.com/Make-Stick-Science-Successful-Learning/dp/0674729013)
-On Designing Work Systems: [Wiring the Winning Organization](https://www.amazon.com/Wiring-Winning-Organization-Slowification-Simplification/dp/1950508420/)
-On Descaling work: [Sooner Safer Happier](https://www.amazon.com/Sooner-Safer-Happier-Patterns-Antipatterns/dp/1942788916)
+On Learning and Feedback: [Make It Stick](https://www.amazon.com/dp/0674729013/ref=nosim?tag=danielscheufl-20)
+On Designing Work Systems: [Wiring the Winning Organization](https://www.amazon.com/dp/1950508420/ref=nosim?tag=danielscheufl-20)
+On Descaling work: [Sooner Safer Happier](https://www.amazon.com/dp/1942788916/ref=nosim?tag=danielscheufl-20)
