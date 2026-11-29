@@ -10,6 +10,13 @@ date: 2026-03-03 09:30:00
 description: Learn to identify transformation activities in your processes where AI excels—from meeting notes to data analysis—by recognizing the verbs AI is good at.
 photos:
   - /img/post_img/man_think_ai.jpg
+further_reading:
+  - title: "The Effective Executive"
+    url: "https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0060833459"
+    affiliate: true
+    cover: "the-effective-executive.jpg"
 ---
 
 ~630 Words | ~2.5min Read
@@ -24,7 +31,7 @@ Or consider spinning up on a new project. You need to quickly gather, interpret,
 
 But not all transformations are about words. Consider Graphs in Excel. They represent the same data (tables and cells) in a contextualize way (visualize graph). The Copilot Analyst agent is built for that. Not only graphing but light programmatic data analysis. Want to find a trend, and then break it down by market? Ask, then ask again, refine and adjust. AI puts the [abilities of an entry-level data-analyst](/blog/ai-as-adapter/) in your hands!
 
-But as Drucker explained something important in [the Effective Executive](https://www.amazon.com/Effective-Executive-Definitive-Harperbusiness-Essentials/dp/B015YMLYGM). Every knowledge worker must know something of who will consume his output to make it useful! _"The task is not to breed generalists. It is to enable a specialist to make himself and his specialty effective. This means he must think through who is to use his output."_ The knowledge worker specialist needs a service mindset—thinking about who consumes your output.
+But as Drucker explained something important in [the Effective Executive](https://www.amazon.com/dp/B015YMLYGM/ref=nosim?tag=danielscheufl-20). Every knowledge worker must know something of who will consume his output to make it useful! _"The task is not to breed generalists. It is to enable a specialist to make himself and his specialty effective. This means he must think through who is to use his output."_ The knowledge worker specialist needs a service mindset—thinking about who consumes your output.
 
 This is where your process improvement skills become critical. You need to start by mapping your processes and identify inefficiencies. Where are you converting one form of data into another? Where are you condensing information? Where are you reformatting outputs for different consumers? Those are opportunities.
 
