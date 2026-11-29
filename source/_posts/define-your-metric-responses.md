@@ -10,6 +10,13 @@ date: 2026-02-03 09:40:00
 photos:
   - img/post_img/conversation.jpg
 description: Metrics are useless if teams don't know how to respond to them. Learn how to define clear responses for each quadrant of your success and balance metrics to turn dashboards into actionable tools.
+further_reading:
+  - title: "The Toyota Way to Lean Leadership"
+    url: "https://www.amazon.com/dp/0071780785/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0071780785"
+    affiliate: true
+    cover: "the-toyota-way-to.jpg"
 ---
 
 ~770 Words | ~3min Read
@@ -50,7 +57,7 @@ Defining these responses, and providing the training is [effective delegation](/
 
 This quadrant-definition pattern chains up and down the organization. If you're a director, work with your team leads. Help them know what you're expecting as corrective action. If you're a team lead, work with individual developers to define your team's standard response. This also works going up. If you're a VP, work with the CEO to understand what they're looking at for your performance. Then you can take that knowledge and chain it down with your Directors. 
 
-This is like [Hoshin Kanri](https://en.wikipedia.org/wiki/Hoshin_Kanri) from [The Toyota Way to Lean Leadership](https://www.amazon.com/Toyota-Way-Lean-Leadership-Development/dp/0071780785) - a 'catch-ball' method they use in defining the companies goals. Leadership talks to team leads. Team leads to teams. Teams talk back to team leads.  Team leads discuss up to management. Back and forth until the whole organization has oscillated through the cycle of defining targets and what can be reasonably expected.
+This is like [Hoshin Kanri](https://en.wikipedia.org/wiki/Hoshin_Kanri) from [The Toyota Way to Lean Leadership](https://www.amazon.com/dp/0071780785/ref=nosim?tag=danielscheufl-20) - a 'catch-ball' method they use in defining the companies goals. Leadership talks to team leads. Team leads to teams. Teams talk back to team leads.  Team leads discuss up to management. Back and forth until the whole organization has oscillated through the cycle of defining targets and what can be reasonably expected.
 
 ### What This Gets You
 
