@@ -12,9 +12,22 @@ photos:
   - img/post_img/blueprint.jpg
 description: Effective Executives must help their organizations evolve their process! But to do so, they must work through others. Effective Product Ownership provides an excellent practice area for this skill. Here's how!
 canonical_url: https://www.improving.com/thoughts/druckers-blueprint-product-owner-to-effective-executive-pt-2/
+further_reading:
+  - title: "The Landmarks of Tomorrow"
+    url: "https://www.amazon.com/dp/B0006AVMNI/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/B0006AVMNI"
+    affiliate: true
+    cover: "landmarks-of-tomorrow.jpg"
+  - title: "The Effective Executive"
+    url: "https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0060833459"
+    affiliate: true
+    cover: "the-effective-executive.jpg"
 ---
 
-Peter Drucker is one of the founders of modern management theory. In 1959, He coined the term “Knowledge Worker” in the [_The Landmarks of Tomorrow_](https://www.amazon.com/Landmarks-tomorrow-Peter-Ferdinand-Drucker/dp/B0006AVMNI). Then in 1967, he authored [_The Effective Executive_](https://www.amazon.com/Effective-Executive-Definitive-Harperbusiness-Essentials/dp/0060833459) a seminal work for today’s practice of management. In _The Effective Executive_, Drucker details the core challenges all executives face, such as discerning between truly unique problems that need a one-off solution, and those which should instead be solved as generic cases. 
+Peter Drucker is one of the founders of modern management theory. In 1959, He coined the term “Knowledge Worker” in the [_The Landmarks of Tomorrow_](https://www.amazon.com/dp/B0006AVMNI/ref=nosim?tag=danielscheufl-20). Then in 1967, he authored [_The Effective Executive_](https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20) a seminal work for today’s practice of management. In _The Effective Executive_, Drucker details the core challenges all executives face, such as discerning between truly unique problems that need a one-off solution, and those which should instead be solved as generic cases. 
 
 Executives must also evolve their processes, capturing and codifying individual, local optimizations into more effective and systemic wholes. In [the first post of this series](/blog/efvexec-po-evolve-process), I pointed out that this codifying of local optimizations is in effect the same as the work of the Effective Product Owner. In fact, there are several other overlaps between Drucker’s Effective Executive and an Effective Product Owner.
 
