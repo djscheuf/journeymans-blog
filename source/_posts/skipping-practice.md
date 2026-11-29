@@ -11,6 +11,19 @@ date: 2024-12-16 09:30:00
 photos: 
   - img/post_img/org_skip_prac.png
 description: 
+further_reading:
+  - title: "Make It Stick"
+    url: "https://www.amazon.com/dp/0674729013/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0674729013"
+    affiliate: true
+    cover: "make-it-stick.jpg"
+  - title: "Extreme Ownership"
+    url: "https://www.amazon.com/dp/1250067057/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1250067057"
+    affiliate: true
+    cover: "extreme-ownership.jpg"
 ---
 > Author's Note: Trying a new format. [Tell me what you think!](mailto:daniel@scheufler.tech)
 
@@ -27,6 +40,6 @@ Practice can simulate rare or hard events. That way, you've seen them before the
 Review your processes. Write them down! Regularly Practice the important ones! And Make time to practice the new ones!
 
 Check out these books for more insight:
-- [Make It Stick](https://www.amazon.com/Make-Stick-Science-Successful-Learning/dp/0674729013) - Learning takes Reps
+- [Make It Stick](https://www.amazon.com/dp/0674729013/ref=nosim?tag=danielscheufl-20) - Learning takes Reps
 - [Atomic Habits](https://jamesclear.com/atomic-habits) - Habits take 21 reps
-- [Extreme Ownership](https://www.amazon.com/Extreme-Ownership-U-S-Navy-SEALs/dp/1250067057) - "Slow is Smooth, Smooth is Fast"
+- [Extreme Ownership](https://www.amazon.com/dp/1250067057/ref=nosim?tag=danielscheufl-20) - "Slow is Smooth, Smooth is Fast"
