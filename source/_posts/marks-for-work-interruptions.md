@@ -11,6 +11,13 @@ date: 2025-01-21 09:30:00
 photos: 
   - img/post_img/hammer_and_egg.jpg
 description: 
+further_reading:
+  - title: "Wiring the Winning Organization"
+    url: "https://www.amazon.com/dp/1950508420/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1950508420"
+    affiliate: true
+    cover: "wiring-the-winning-organization.jpg"
 ---
 > Author's Note: Trying a new format. [Tell me what you think!](mailto:daniel@scheufler.tech)
 
@@ -24,7 +31,7 @@ This should include markers both the good times and during disruptions!
 Check out [this set of Behavioral Markers](/mature-team-behaviors/), now including Disruption Behaviors!
 
 Reach out to [Dan Walsh](https://www.linkedin.com/in/danwalsh1115/) for more on [Scaling Agile Mindset with Behavioral Markers](https://www.slideshare.net/slideshow/scaling-an-agile-mindset-with-behavioral-marker-systems-2024-03pdf/266681348), from whom I first learned about Behavioral Markers!
-I read about how a Toyota Factory handles work disruptions in [Wiring the Winning Organization](https://www.amazon.com/Wiring-Winning-Organization-Slowification-Simplification/dp/1950508420/), which sparked the expansion. 
+I read about how a Toyota Factory handles work disruptions in [Wiring the Winning Organization](https://www.amazon.com/dp/1950508420/ref=nosim?tag=danielscheufl-20), which sparked the expansion. 
 For Disruptions, I advocate for the following behavioral markers:
 
 ## Recommended Behaviors
