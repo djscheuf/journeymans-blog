@@ -10,9 +10,16 @@ date: 2024-07-02 09:30:00
 photos: 
   - https://prodimage.images-bn.com/pimages/9781647821241_p0_v1_s1200x630.jpg
 description: I recently found and read Marcus Buckingham's Love and Work. I found it a good read, and thought I'd share my takeaways in this review. 
+further_reading:
+  - title: "Love and Work"
+    url: "https://www.amazon.com/dp/1647821231/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1647821231"
+    affiliate: true
+    cover: "love-and-work.jpg"
 ---
 
-While listening to an episode of [Diary of a CEO](https://www.youtube.com/watch?v=NZd9luVXB80), I caught an interview of [Marcus Buckingham](https://en.wikipedia.org/wiki/Marcus_Buckingham). While he did mention the book, [Love and Work](https://www.amazon.com/Love-Work-Find-What-Rest/dp/1647821231), I was most caught by his perspective on work and the fundamentals of leadership. It resonated deeply with my own belief, and experience, so I thought I'd give his book a try. 
+While listening to an episode of [Diary of a CEO](https://www.youtube.com/watch?v=NZd9luVXB80), I caught an interview of [Marcus Buckingham](https://en.wikipedia.org/wiki/Marcus_Buckingham). While he did mention the book, [Love and Work](https://www.amazon.com/dp/1647821231/ref=nosim?tag=danielscheufl-20), I was most caught by his perspective on work and the fundamentals of leadership. It resonated deeply with my own belief, and experience, so I thought I'd give his book a try. 
 
 If I had to summarize the book in a few sentences, here's what I think was the most important:
 - The most productive, happy people are working from a strength which is something that strengthens or restore you, not merely an area of high performance.
