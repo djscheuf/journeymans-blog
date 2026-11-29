@@ -10,6 +10,13 @@ date: 2026-06-23 09:30:00
 description: Transformations aren't projects with finish lines—they're ongoing processes. Learn how to steward AI transformation through pilot teams, learning cycles, and organizational change that actually sticks.
 photos:
   - /img/post_img/ocean_thought.jpg
+further_reading:
+  - title: "Wiring the Winning Organization"
+    url: "https://www.amazon.com/dp/1950508420/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1950508420"
+    affiliate: true
+    cover: "wiring-the-winning-organization.jpg"
 ---
 
 ~960 Words | ~4min Read

@@ -10,6 +10,19 @@ date: 2026-07-21 09:30:00
 description: AI software factories enable one programmer to go from idea to PR automatically, but SOC 2 demands separation of duties. The solution isn't forcing humans back into the loop—it's embedding adversarial compliance agents directly into the pipeline.
 photos:
   - /img/post_img/checklist.png
+further_reading:
+  - title: "Accelerate"
+    url: "https://www.amazon.com/dp/1942788339/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1942788339"
+    affiliate: true
+    cover: "accelerate.jpg"
+  - title: "The DevOps Handbook"
+    url: "https://www.amazon.com/dp/1950508404/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1950508404"
+    affiliate: true
+    cover: "the-devops-handbook.jpg"
 ---
 
 ~420 Words | ~1.5min Read

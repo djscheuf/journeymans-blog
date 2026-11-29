@@ -10,6 +10,25 @@ date: 2026-09-15 09:30:00
 description: Most process gates are accretion from mistakes of the past, inherited constraints that may no longer apply. Learn a practical technique for stripping your process back to its true minimum viable form and rebuilding intentionally.
 photos:
   - /img/post_img/castle.jpg
+further_reading:
+  - title: "The Goal"
+    url: "https://www.amazon.com/dp/0884271951/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0884271951"
+    affiliate: true
+    cover: "the-goal.jpg"
+  - title: "Systemantics"
+    url: "https://www.amazon.com/dp/0812906748/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0812906748"
+    affiliate: true
+    cover: "systemantics.jpg"
+  - title: "Accelerate"
+    url: "https://www.amazon.com/dp/1942788339/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1942788339"
+    affiliate: true
+    cover: "accelerate.jpg"
 ---
 
 ~380 Words | ~1.5min Read

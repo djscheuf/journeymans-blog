@@ -11,6 +11,13 @@ photos:
   - /img/post_img/checklist.png
 description: Reliable AI task agents begin with measurable exit criteria. Define what done means, encode the task clearly, and validate the output before trying to automate the workflow.
 canonical_url: https://www.improving.com/thoughts/define-done-before-you-build-a-task-agent/
+further_reading:
+  - title: "Specification by Example"
+    url: "https://www.amazon.com/dp/1617290084/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1617290084"
+    affiliate: true
+    cover: "specification-by-example.jpg"
 ---
 
 ~1050 Words | ~4min Read
