@@ -9,6 +9,13 @@ date: 2025-04-29 09:30:00
 photos: 
   - img/post_img/code_wall.jpg
 description: Recently a Software Engineer Budy of mine reached out about some code I wrote 6 years ago. Turns out my temporary fix was rather permanent...
+further_reading:
+  - title: "The Effective Executive"
+    url: "https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0060833459"
+    affiliate: true
+    cover: "the-effective-executive.jpg"
 ---
 > Author's Note: I'm launching a newsletter! If you'd like to be the first notified, with content like this send direct to you: [Sign up Today](https://subscribepage.io/nOrcj7)! 
 > I'll still post to the blog, but the newsletter will always receive it first! Hope to see you _Next Iteration_!
@@ -17,7 +24,7 @@ I recently have a Software Engineer buddy of mine reach out about some code I wr
 
 For my part, I had a good laugh remembering that moment. At the time, I felt the code in question was rather hacky. I sensed that there was a better, or 'proper' way to build that function. But in the moment, I couldn't figure it out. With time running out for the sprint, I wrapped it in some tests. Then I dropped an apology for whatever future developer had to come back and fix my work. I was certain it was going to cause problems in the future. But my buddy had only tagged me because he thought it was funny. He didn't need to fix it. He found it while preparing to fix another part of the code!
 
-This whole incident brought to mind a point from the [Effective Executive](https://www.amazon.com/Effective-Executive-Definitive-Harperbusiness-Essentials/dp/0060833459) by Drucker.
+This whole incident brought to mind a point from the [Effective Executive](https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20) by Drucker.
 > There is nothing so permanent as the temporary.
 
 Drucker observed that many 'temporary' fixes end up becoming permanent fixtures. The pressure for daily delivery, and the demands on our attention almost ensure it. When I first read it, I thought it was a cautionary statement. Make sure your 'temporary' fix is solid , because it will become permanent! Looking back, I begin to question my original interpretation.

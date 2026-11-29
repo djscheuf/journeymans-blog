@@ -12,9 +12,16 @@ photos:
   - img/post_img/blueprint.jpg
 description: While reading through the Effective Executive, I noticed a link between Drucker's recommendations and real organizational opportunity. It starts with evolving your business processes!
 canonical_url: https://www.improving.com/thoughts/druckers-blueprint-product-owner-to-effective-executive-pt-1/
+further_reading:
+  - title: "The Effective Executive"
+    url: "https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0060833459"
+    affiliate: true
+    cover: "the-effective-executive.jpg"
 ---
 
-I was re-reading Peter F. Drucker's [The Effective Executive](https://www.amazon.com/Effective-Executive-Definitive-Harperbusiness-Essentials/dp/0060833459) when I saw a novel insight. I saw a way to better integrate Agile transformations, especially in software, into the organization. The connection comes from the skills an executive needs to be effective. Drucker identifies several of these in his book.
+I was re-reading Peter F. Drucker's [The Effective Executive](https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20) when I saw a novel insight. I saw a way to better integrate Agile transformations, especially in software, into the organization. The connection comes from the skills an executive needs to be effective. Drucker identifies several of these in his book.
 
 Consider your business processes. Every process has a baseline. The effective contributors will change the process to better serve the customer. The Effective Executive takes these local optimizations and codifies them into a more effective whole. 
 
