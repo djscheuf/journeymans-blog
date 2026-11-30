@@ -11,6 +11,19 @@ description: Your business data reveals where problems exist, but not how to sol
 photos:
   - /img/post_img/thinker.png
 used-hotpot: true
+further_reading:
+  - title: "The Effective Executive"
+    url: "https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0060833459"
+    affiliate: true
+    cover: "the-effective-executive.jpg"
+  - title: "The Fifth Discipline"
+    url: "https://www.amazon.com/dp/0385517254/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0385517254"
+    affiliate: true
+    cover: "the-fifth-discipline.jpg"
 ---
 
 ~630 Words | ~2.5min Read

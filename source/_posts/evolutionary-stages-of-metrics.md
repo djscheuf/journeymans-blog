@@ -10,6 +10,19 @@ date: 2026-02-03 09:30:00
 photos:
   - img/post_img/map_and_compass.jpg
 description: Teams evolve through predictable stages of measurement maturity—from tracking work to measuring business outcomes—and you can't skip stages.
+further_reading:
+  - title: "Measure What Matters"
+    url: "https://www.amazon.com/dp/0525536221/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0525536221"
+    affiliate: true
+    cover: "measure-what-matters.jpg"
+  - title: "How to Measure Anything"
+    url: "https://www.amazon.com/dp/1118539273/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1118539273"
+    affiliate: true
+    cover: "how-to-measure-anything.jpg"
 ---
 
 ~630 Words | ~2.5min Read
@@ -36,6 +49,6 @@ What do you need your team to focus on right now? That question drives which sta
 
 [Deming](https://en.wikipedia.org/wiki/W._Edwards_Deming) warned us: _"People with targets and jobs dependent upon meeting them will probably meet the targets - even if they have to destroy the enterprise to do it."_ That's why metrics must evolve with your team's maturity. Some metrics will help you establish a process. Some will help you refine it's precision. But any performance target will be gamed to the detriment of your organization. 
 
-This framework is a map, not a replacement for deeper resources like [Measure What Matters](https://www.amazon.com/Measure-What-Matters-audiobook/dp/B07BMJ4L1S) or [How to Measure Anything](https://www.amazon.com/How-Measure-Anything-Intangibles-Business/dp/1118539273). All models are wrong, but some are useful. This one aims to give you a sense of direction. Use it to help drive maturity using an incredibly powerful tool. 
+This framework is a map, not a replacement for deeper resources like [Measure What Matters](https://www.amazon.com/dp/B07BMJ4L1S/ref=nosim?tag=danielscheufl-20) or [How to Measure Anything](https://www.amazon.com/dp/1118539273/ref=nosim?tag=danielscheufl-20). All models are wrong, but some are useful. This one aims to give you a sense of direction. Use it to help drive maturity using an incredibly powerful tool. 
 
 [Admiral Grace Murray Hopper](https://en.wikipedia.org/wiki/Grace_Hopper) reminded us: _"You manage things; you lead people."_ Metrics help you guide people's focus. The question isn't what metrics should you use. The question is: what stage are you in, and what does your team need to focus on now?

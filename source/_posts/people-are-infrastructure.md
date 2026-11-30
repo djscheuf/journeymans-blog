@@ -10,6 +10,13 @@ date: 2026-10-13 09:30:00
 description: People carry the tacit knowledge that keeps software running. Treating them as replaceable costs removes critical infrastructure and defers the bill to outages, maintenance fires, and late-night calls.
 photos:
   - /img/post_img/bookshelf.jpg
+further_reading:
+  - title: "Peopleware"
+    url: "https://www.amazon.com/dp/0321934113/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0321934113"
+    affiliate: true
+    cover: "peopleware.jpg"
 ---
 
 ~840 Words | ~3.5min Read

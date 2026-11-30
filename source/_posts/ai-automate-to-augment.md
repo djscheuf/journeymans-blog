@@ -11,6 +11,13 @@ photos:
   - /img/post_img/man_think_ai.jpg
 description: AI is most valuable not as a replacement for knowledge workers, but as an adapter that transforms their expertise into new kinds of output. Unlocking that value requires people who can clearly describe their intent and imagine what an infinite team of specialists makes possible.
 canonical_url: https://www.improving.com/thoughts/ai-worker-augmentation/
+further_reading:
+  - title: "The Goal"
+    url: "https://www.amazon.com/dp/0884271951/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0884271951"
+    affiliate: true
+    cover: "the-goal.jpg"
 ---
 
 ~930 Words | ~3.5min Read

@@ -10,6 +10,13 @@ date: 2026-10-27 09:30:00
 description: AI-driven role changes are the latest turn in a recurring cycle of abstraction and consolidation. Organizations should define tomorrow's contributions and retrain the people who already understand today's work.
 photos:
   - /img/post_img/man_think_ai.jpg
+further_reading:
+  - title: "The Effective Executive"
+    url: "https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0060833459"
+    affiliate: true
+    cover: "the-effective-executive.jpg"
 ---
 
 ~600 Words | ~2.5min Read

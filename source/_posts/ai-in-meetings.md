@@ -10,8 +10,15 @@ date: 2025-11-18 09:30:00
 photos: 
   - img/post_img/man_think_ai.jpg
 description: AI won't transform your business, or your meetings. Effective meetings, and effective organizations depend on the same things - The Right People, using the Right Process, supported by the Right Tech IN THAT ORDER! AI only hits that last part. We humans still need to handle those first two well.
+further_reading:
+  - title: "The Effective Executive"
+    url: "https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0060833459"
+    affiliate: true
+    cover: "the-effective-executive.jpg"
 ---
-Everyone has survived at least one meeting that could have been an email. In fact, bad meetings are one of the most common pain points in large  organizations. Bad meetings are a symptom of wider organizational dysfunction. And we've known [since the 60s](https://www.amazon.com/Effective-Executive-Definitive-Harperbusiness-Essentials/dp/0060833459)!
+Everyone has survived at least one meeting that could have been an email. In fact, bad meetings are one of the most common pain points in large  organizations. Bad meetings are a symptom of wider organizational dysfunction. And we've known [since the 60s](https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20)!
 But still they persist. And now with the advent of AI, we turn to these new tools with fresh hope. Maybe, just maybe, they can help relieve the burden?
 
 Sorry to rain on your parade, but [AI won't transform your business, or your meetings](/blog/ai-wont-transform). Effective meetings, and effective organizations depend on the same things: The Right People, using the Right Process, supported by the Right Tech IN THAT ORDER! AI only hits that last part. We humans still need to handle those first two well.

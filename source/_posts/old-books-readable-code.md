@@ -12,6 +12,12 @@ used-hotpot: true
 photos: 
   - img/post_img/frustration.jpg
 description: Have you ever read some old code, and immediately thought "Why on earth would the call it _that_!?" We can learn a trick from some old books to help write better code today!
+further_reading:
+  - title: "The Complete Book of Five Rings"
+    url: "https://www.amazon.com/dp/B00NLNUZRG/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/B00NLNUZRG"
+    affiliate: true
 ---
 ~440 Words | ~2 min read
 
@@ -19,7 +25,7 @@ Have you ever read some old code, and immediately thought "Why on earth would th
 
 The question we need to answer is _"why is code ,written long ago, harder to read?"_ Don't go off half-cocked! It is not because we are better than our fore-fathers at writing readable code. We are still human after all. Instead it is something about our language. (No, not C, the human one). It is an attribute of our language I was recently shown. And I found it whilst reading an old book.
 
-The translator was explaining why the 5th book in [Musashi's Book of Five Rings](https://www.amazon.com/Complete-Book-of-Five-Rings-audiobook/dp/B00NLNUZRG/) was often called the "Book of Void". He explained how the original meaning carries deep cultural and historical context. So modern readers lack the reference that the meaning originally came from. Thus the translator had to provide more description beyond direct translation. This same phenomena is also why reading older code today is more difficult. We have lost some of the context as the language, both in our use, and in the company's use. Great, now we understand that the code is less readable because English changed! But what do we do about it _today_? 
+The translator was explaining why the 5th book in [Musashi's Book of Five Rings](https://www.amazon.com/dp/B00NLNUZRG/ref=nosim?tag=danielscheufl-20) was often called the "Book of Void". He explained how the original meaning carries deep cultural and historical context. So modern readers lack the reference that the meaning originally came from. Thus the translator had to provide more description beyond direct translation. This same phenomena is also why reading older code today is more difficult. We have lost some of the context as the language, both in our use, and in the company's use. Great, now we understand that the code is less readable because English changed! But what do we do about it _today_? 
 
 Well, there are a couple things we can do, because we have new tools. For example, One thing LLMs are pretty good at is Text Summarization. A brief analysis of your old code by Claude , will give you a better idea of what that one weirdly named variable is for. It can even tell you how it relates to the rest of the system! And it will do so faster than you could by digging.
 

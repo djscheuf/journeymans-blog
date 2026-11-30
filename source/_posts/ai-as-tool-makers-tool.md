@@ -10,6 +10,13 @@ date: 2026-04-14 09:30:00
 description: AI's real value isn't in being the one magic tool—it's in being a tool for making all kinds of tools. Learn how to shift from asking "what can AI do?" to "what tools can I build with AI?"
 photos:
   - /img/post_img/tool_kit.jpg
+further_reading:
+  - title: "The Effective Executive"
+    url: "https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0060833459"
+    affiliate: true
+    cover: "the-effective-executive.jpg"
 ---
 
 ~610 Words | ~2.5min Read
@@ -22,7 +29,7 @@ You've might have already experienced this without realizing it. You ask AI to d
 
 But here's where it gets interesting. [AI excels at transformation tasks](/blog/ai-transformation-verbs/), that is changing data from one form to another. Summarization, Translation, Reframing, that kind of thing. It's not great at computation or repeatable execution. But it can generate the script for you! Need something done repeatedly and reliably? AI can help you build the automation. Need to transform information? AI can do it directly or help you create the workflow to do it better next time.
 
-This means our job has shifted. We need to think deeply about our work. Not just what we do, but why we do it. Drucker called this out in the [Effective Executive](https://www.amazon.com/Effective-Executive-Definitive-Harperbusiness-Essentials/dp/0060833459). He said a Knowledge workers need think through what should be done and why. That includes who will use what we're producing, and their context! We have to define the task well before we can hope to improve it.
+This means our job has shifted. We need to think deeply about our work. Not just what we do, but why we do it. Drucker called this out in the [Effective Executive](https://www.amazon.com/dp/0060833459/ref=nosim?tag=danielscheufl-20). He said a Knowledge workers need think through what should be done and why. That includes who will use what we're producing, and their context! We have to define the task well before we can hope to improve it.
 
 What is it you're trying to do? Why are you trying to do that? Who's going to use what you're making? Only then can you identify where AI fits, where it can create tools to make your work better. Then we look for the spots where we need tools. Transformation tasks that could use AI directly. Computation tasks are where we use AI to generate a repeatable script.
 

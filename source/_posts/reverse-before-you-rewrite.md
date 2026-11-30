@@ -10,6 +10,19 @@ date: 2026-09-29 09:30:00
 description: Legacy codebases are legacy because they lack tests. Here's how to use AI to reverse-engineer business rules and build the guardrails that make a safe, AI-accelerated rewrite possible.
 photos:
   - /img/post_img/code_wall.jpg
+further_reading:
+  - title: "Working Effectively with Legacy Code"
+    url: "https://www.amazon.com/dp/0131177052/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0131177052"
+    affiliate: true
+    cover: "working-effectively-with-legacy.jpg"
+  - title: "Specification by Example"
+    url: "https://www.amazon.com/dp/1617290084/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1617290084"
+    affiliate: true
+    cover: "specification-by-example.jpg"
 ---
 
 ~900 Words | ~3.5min Read

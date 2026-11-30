@@ -10,6 +10,25 @@ date: 2025-06-24 09:30:00
 photos: 
   - img/post_img/balancing_stones.jpg
 description: It's always interesting when your work shows up at home. I recently wrote about how Leftover Maintenance Become Unplanned Work. And in fact I encountered just such a situation at home... in my own breaker box. 
+further_reading:
+  - title: "The Goal"
+    url: "https://www.amazon.com/dp/0884271951/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0884271951"
+    affiliate: true
+    cover: "the-goal.jpg"
+  - title: "The Phoenix Project"
+    url: "https://www.amazon.com/dp/1950508943/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1950508943"
+    affiliate: true
+    cover: "the-phoenix-project.jpg"
+  - title: "The New Economics"
+    url: "https://www.amazon.com/dp/0262535939/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0262535939"
+    affiliate: true
+    cover: "the-new-economics.jpg"
 ---
 
 > Author's Note: I'm launching a newsletter! If you'd like to be the first notified, with content like this send direct to you: [Sign up Today](https://subscribepage.io/nOrcj7)! 
@@ -19,7 +38,7 @@ description: It's always interesting when your work shows up at home. I recently
 There's some truth in the statement: 
 > "Show me your calendar, and I'll show you what you care about".
 
-The idea is that our decisions about how we use our time, reflect our values. And the same is true for the distribution of our work. Books like [The Goal](https://www.amazon.com/Goal-Process-Ongoing-Improvement/dp/0884271951/), or [The Phoenix Project](https://www.amazon.com/Phoenix-Project-bestselling-author-Unicorn/dp/1950508943/) suggest there are 4 categories for our work. In IT, these are:
+The idea is that our decisions about how we use our time, reflect our values. And the same is true for the distribution of our work. Books like [The Goal](https://www.amazon.com/dp/0884271951/ref=nosim?tag=danielscheufl-20), or [The Phoenix Project](https://www.amazon.com/dp/1950508943/ref=nosim?tag=danielscheufl-20) suggest there are 4 categories for our work. In IT, these are:
 - Business Projects - Building new capabilities for the business
 - Internal Project - Building new capacity for IT
 - Operation Changes - Standard Maintenance, or OMS
@@ -42,7 +61,7 @@ But we, IT, seldom do a good job explaining the trade-offs to the business. "Wha
 So create space for yourself and for your business. Retire tools where the value-trade-off isn't present any more. Create space for yourself, by growing out of the problem. Through Internal Projects, you create new capacities and opportunities, like automated plate spinners.
 
 ### A Note about Unplanned Work
-Even in a stable system, you should still expect occasional unplanned work. You cannot remove it. Though you can reduce certain classes of unplanned work. After all it's impossible to predict when the next [Crowdstrike](https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages) will happen. The key is in 'Special Causes' and 'Common Causes' of Unplanned Work. Read Deming's [The New Economics](https://www.amazon.com/Economics-Industry-Government-Education-Press/dp/0262535939/) for more on this.
+Even in a stable system, you should still expect occasional unplanned work. You cannot remove it. Though you can reduce certain classes of unplanned work. After all it's impossible to predict when the next [Crowdstrike](https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages) will happen. The key is in 'Special Causes' and 'Common Causes' of Unplanned Work. Read Deming's [The New Economics](https://www.amazon.com/dp/0262535939/ref=nosim?tag=danielscheufl-20) for more on this.
 
 ### Now What?
 With all this talk about work distribution, what do you do now?

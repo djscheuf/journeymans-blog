@@ -10,6 +10,13 @@ date: 2026-06-09 09:30:00
 description: AI that claims code is 'fully tested' but doesn't compile teaches us the same lesson Waterfall did - slow feedback loops compound errors. Build self-validating workflows that give AI immediate feedback at the speed it operates, catching bugs when they're cheapest to fix.
 photos:
   - /img/post_img/checklist.png
+further_reading:
+  - title: "Test Driven Development"
+    url: "https://www.amazon.com/dp/0321146530/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/0321146530"
+    affiliate: true
+    cover: "test-driven-development.jpg"
 ---
 
 ~710 Words | ~3min Read

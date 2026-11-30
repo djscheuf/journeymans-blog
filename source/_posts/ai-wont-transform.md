@@ -10,6 +10,25 @@ photos:
   - img/post_img/man_think_ai.jpg
 used-hotpot: true
 description: AI won't transform your business. No tool does. Rather clever people applying those tools do. Focus on enabling them, for the benefits you're looking for. 
+further_reading:
+  - title: "Sooner Safer Happier"
+    url: "https://www.amazon.com/dp/1950508412/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1950508412"
+    affiliate: true
+    cover: "sooner-safer-happier.jpg"
+  - title: "Wiring the Winning Organization"
+    url: "https://www.amazon.com/dp/1950508420/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1950508420"
+    affiliate: true
+    cover: "wiring-the-winning-organization.jpg"
+  - title: "Team Topologies"
+    url: "https://www.amazon.com/dp/1942788819/ref=nosim?tag=danielscheufl-20"
+    type: book
+    source_url: "https://www.amazon.com/dp/1942788819"
+    affiliate: true
+    cover: "team-topologies.jpg"
 ---
 
 > Author's Note: If you'd like to be the first notified, with content like this sent direct to you: [Sign up for the Newsletter](https://subscribepage.io/nOrcj7)! 
@@ -40,7 +59,7 @@ Instead renew the way you think about doing business.
 Then you can transform your business by using the new technology!
 
 Check out these books for useful techniques and approaches as you do:
-- [Sooner Safer Happier](https://www.amazon.com/dp/1950508412/),
-- [Wiring the Winning Organization](https://www.amazon.com/dp/B0CLH9WMSB),
-- and [Team Topologies](https://www.amazon.com/dp/1942788819/)
+- [Sooner Safer Happier](https://www.amazon.com/dp/1950508412/ref=nosim?tag=danielscheufl-20),
+- [Wiring the Winning Organization](https://www.amazon.com/dp/B0CLH9WMSB/ref=nosim?tag=danielscheufl-20),
+- and [Team Topologies](https://www.amazon.com/dp/1942788819/ref=nosim?tag=danielscheufl-20)
 
