@@ -39,4 +39,4 @@ That's 'Smart Trust': trust one answer provisionally, sized to the risk, then ve
 
 None of that takes deep expertise to start. Asking "is this right?" before you act is a habit anyone can learn. But knowing which logs to open, and recognizing nested pagination for what it was, came from my experience. Mom had the tools and still needed someone to call. But our  process is copy-able. The judgment inside it takes practice.
 
-We survived, and we found where the landmine was buried. Now think about who calls you when AI advice goes sideways. You can't expect them to become specialists. So, what questions do they need to answer before they act, instead of after? I also wrote up how we changed her design process to avoid the next landmine  in [this post](). Check it out!
+We survived, and we found where the landmine was buried. Now think about who calls you when AI advice goes sideways. You can't expect them to become specialists. So, what questions do they need to answer before they act, instead of after? I also wrote up how we changed her design process to avoid the next landmine  in [this post](/blog/evaluating-ai-suggested-designs/). Check it out!
