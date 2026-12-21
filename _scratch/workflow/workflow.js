@@ -21,6 +21,7 @@
  *   11. commit-post         (deterministic) — git add + commit "post(<slug>)"
  *   12. push-branch         (deterministic) — git push -u origin post/<slug>
  *   13. restore-master      (deterministic) — git checkout master; lock released
+ *   14. newsletter-kit      (deterministic) — workdir/newsletter-kit.json for MailerLite WYSIWYG paste
  *
  * Agentic steps call `devin -p` headless (same as example_workflow.js) and
  * are expected to mutate workdir/post.json in place.
@@ -35,6 +36,7 @@ const { curateInput } = require('./02-curate-input');
 const { validateSchema } = require('./07-validate-schema');
 const { fetchLinkAssets } = require('./07b-fetch-link-assets');
 const { generatePost } = require('./08-generate-post');
+const { generateNewsletterKit } = require('./14-newsletter-kit');
 
 const DEVIN_BIN = process.env.DEVIN_BIN || 'devin';
 const WORKFLOW_DIR = __dirname;
@@ -238,6 +240,11 @@ const steps = {
     git(['checkout', 'master'], ctx.repoRoot, 'restore-master');
     return { success: true };
   },
+  'newsletter-kit': (ctx) => {
+    const result = runStep('newsletter-kit', () => generateNewsletterKit(ctx.workdir));
+    console.log(`[newsletter-kit] wrote ${result.output}`);
+    return { success: true };
+  },
 };
 
 const nextStep = {
@@ -254,7 +261,8 @@ const nextStep = {
   'create-branch': 'commit-post',
   'commit-post': 'push-branch',
   'push-branch': 'restore-master',
-  'restore-master': null,
+  'restore-master': 'newsletter-kit',
+  'newsletter-kit': null,
 };
 
 function git(args, cwd, stage) {
