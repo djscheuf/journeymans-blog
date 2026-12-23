@@ -3,6 +3,8 @@
  * bpi-to-blog-post-workflow.js — BPI document → committed Hexo blog post.
  *
  * Usage: node bpi-to-blog-post-workflow.js <path-to-bpi.md> <publish-date YYYY-MM-DD>
+ *        node workflow.js --step <name> --context <zkid> [--bpi <path-to-bpi.md>]
+ *          re-runs a single step against an existing workdir/<zkid> context.
  *
  * Orchestrates the pipeline described in bpi-to-blog-post-pipeline.md:
  *
@@ -22,6 +24,8 @@
  *   12. push-branch         (deterministic) — git push -u origin post/<slug>
  *   13. restore-master      (deterministic) — git checkout master; lock released
  *   14. newsletter-kit      (deterministic) — workdir/newsletter-kit.json for MailerLite WYSIWYG paste
+ *   15. archive-bpi         (deterministic) — move BPI from sibling folder BPI_SOURCE_FOLDER (default
+ *                           "Pipeline") to BPI_DEST_FOLDER (default "Blog"); both overridable via env
  *
  * Agentic steps call `devin -p` headless (same as example_workflow.js) and
  * are expected to mutate workdir/post.json in place.
@@ -39,6 +43,8 @@ const { generatePost } = require('./08-generate-post');
 const { generateNewsletterKit } = require('./14-newsletter-kit');
 
 const DEVIN_BIN = process.env.DEVIN_BIN || 'devin';
+const BPI_SOURCE_FOLDER = process.env.BPI_SOURCE_FOLDER || 'Pipeline';
+const BPI_DEST_FOLDER = process.env.BPI_DEST_FOLDER || 'Blog';
 const WORKFLOW_DIR = __dirname;
 const REPO_ROOT = path.resolve(WORKFLOW_DIR, '../..');
 
@@ -245,7 +251,27 @@ const steps = {
     console.log(`[newsletter-kit] wrote ${result.output}`);
     return { success: true };
   },
+  'archive-bpi': (ctx) => {
+    const dest = runStep('archive-bpi', () => moveBpiToDestination(ctx.bpiPath));
+    console.log(`[archive-bpi] moved BPI → ${dest}`);
+    return { success: true };
+  },
 };
+
+// Moves <parent>/<BPI_SOURCE_FOLDER>/<file> to <parent>/<BPI_DEST_FOLDER>/<file>.
+function moveBpiToDestination(bpiPath) {
+  const srcDir = path.dirname(bpiPath);
+  if (path.basename(srcDir) !== BPI_SOURCE_FOLDER) {
+    throw new Error(`BPI must live in a "${BPI_SOURCE_FOLDER}" folder to be archived, found: ${srcDir}`);
+  }
+  const destDir = path.join(path.dirname(srcDir), BPI_DEST_FOLDER);
+  const dest = path.join(destDir, path.basename(bpiPath));
+  if (!fs.existsSync(bpiPath)) throw new Error(`BPI not found: ${bpiPath}`);
+  if (fs.existsSync(dest)) throw new Error(`destination already exists: ${dest}`);
+  fs.mkdirSync(destDir, { recursive: true });
+  fs.renameSync(bpiPath, dest);
+  return dest;
+}
 
 const nextStep = {
   'validate-bpi': 'curate-input',
@@ -262,7 +288,8 @@ const nextStep = {
   'commit-post': 'push-branch',
   'push-branch': 'restore-master',
   'restore-master': 'newsletter-kit',
-  'newsletter-kit': null,
+  'newsletter-kit': 'archive-bpi',
+  'archive-bpi': null,
 };
 
 function git(args, cwd, stage) {
@@ -282,6 +309,9 @@ function makeZkid(date = new Date()) {
   const p = (n) => String(n).padStart(2, '0');
   return `${date.getFullYear()}${p(date.getMonth() + 1)}${p(date.getDate())}${p(date.getHours())}${p(date.getMinutes())}`;
 }
+
+// Steps that mutate git state; single-step runs of these still take the lock.
+const GIT_CRITICAL_STEPS = new Set(['verify-master', 'create-branch', 'commit-post', 'push-branch', 'restore-master']);
 
 async function workflow(bpiPath, publishDate) {
   const zkid = makeZkid();
@@ -308,12 +338,7 @@ async function workflow(bpiPath, publishDate) {
       currentStep = nextStep[currentStep];
     }
   } catch (e) {
-    if (e instanceof WorkflowError) {
-      console.error(`[${e.stage}] ERROR: ${e.message}`);
-      process.exitCode = 1;
-    } else {
-      throw e;
-    }
+    reportError(e);
   } finally {
     if (lockHeld) {
       if (process.exitCode) {
@@ -327,13 +352,91 @@ async function workflow(bpiPath, publishDate) {
   console.log('[workflow] pipeline completed successfully.');
 }
 
+function reportError(e) {
+  if (e instanceof WorkflowError) {
+    console.error(`[${e.stage}] ERROR: ${e.message}`);
+    process.exitCode = 1;
+  } else {
+    throw e;
+  }
+}
+
+// Re-runs a single step against an existing workdir/<zkid> context.
+async function workflowStep(stepName, zkid, bpiPath = null) {
+  if (!steps[stepName]) {
+    console.error(`[workflow] ERROR: unknown step "${stepName}". Valid steps: ${Object.keys(steps).join(', ')}`);
+    process.exitCode = 1;
+    return;
+  }
+  const workdir = path.join(WORKFLOW_DIR, 'workdir', zkid);
+  if (!fs.existsSync(path.join(workdir, 'post.json')) && !['validate-bpi', 'curate-input'].includes(stepName)) {
+    console.error(`[workflow] ERROR: no post.json in ${workdir} — bad --context label?`);
+    process.exitCode = 1;
+    return;
+  }
+  const ctx = {
+    bpiPath: bpiPath ? path.resolve(bpiPath) : null,
+    publishDate: null,
+    repoRoot: REPO_ROOT,
+    zkid,
+    workdir,
+  };
+  console.log(`[workflow] single step "${stepName}" against context ${zkid}`);
+
+  const lockHeld = GIT_CRITICAL_STEPS.has(stepName);
+  if (lockHeld) acquireGitLock(zkid);
+  try {
+    const result = await steps[stepName](ctx);
+    if (!result.success) fail('workflow', `step ${stepName} failed`);
+  } catch (e) {
+    reportError(e);
+  } finally {
+    if (lockHeld) releaseGitLock(zkid);
+  }
+  if (process.exitCode) return;
+  console.log('[workflow] step completed successfully.');
+}
+
 module.exports = { acquireGitLock, releaseGitLock, makeZkid, GIT_LOCK_PATH };
 
+const USAGE = [
+  'Usage:',
+  '  node workflow.js <path-to-bpi.md> <publish-date YYYY-MM-DD>   full pipeline',
+  '  node workflow.js --step <name> --context <zkid> [--bpi <path-to-bpi.md>]   re-run one step',
+].join('\n');
+
 if (require.main === module) {
-  const [bpiPath, publishDate] = process.argv.slice(2);
-  if (!bpiPath || !publishDate) {
-    console.error('Usage: node bpi-to-blog-post-workflow.js <path-to-bpi.md> <publish-date YYYY-MM-DD>');
-    process.exit(1);
+  const args = process.argv.slice(2);
+  const flagValue = (flag) => {
+    const i = args.indexOf(flag);
+    return i !== -1 ? args[i + 1] : null;
+  };
+
+  const stepName = flagValue('--step');
+  if (stepName !== null) {
+    const zkid = flagValue('--context');
+    const bpiPath = flagValue('--bpi');
+    if (!zkid) {
+      console.error('--step requires --context <working dir label, e.g. 202612210928>');
+      console.error(USAGE);
+      process.exit(1);
+    }
+    if (!stepName || ['--step', '--context', '--bpi'].includes(stepName)) {
+      console.error('--step requires a step name');
+      console.error(USAGE);
+      process.exit(1);
+    }
+    if (['validate-bpi', 'curate-input', 'archive-bpi'].includes(stepName) && !bpiPath) {
+      console.error(`step "${stepName}" also needs --bpi <path-to-bpi.md>`);
+      process.exit(1);
+    }
+    workflowStep(stepName, zkid, bpiPath);
+  } else {
+    const [bpiPath, publishDate] = args;
+    if (!bpiPath || !publishDate) {
+      console.error(USAGE);
+      process.exit(1);
+    }
+    workflow(bpiPath, publishDate);
   }
-  workflow(bpiPath, publishDate);
 }
