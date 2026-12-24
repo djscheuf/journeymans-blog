@@ -6,7 +6,7 @@ tags:
   - ai
   - delegation
   - decision-making
-date: 2027-12-23 09:30:00
+date: 2026-12-23 09:30:00
 photos:
   - img/post_img/knowledge_base.jpg
 description: Someone asked me recently, "How do you capture your opinions and judgment?" They meant it for AI workflows.
